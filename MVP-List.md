@@ -10,19 +10,23 @@
   + Users can't use certain features without logging in (creating chirps & likes)
 
 ### 3. Home Feed (03/30/2019, 2 days)
-  + Logged in users can create chirps
-  + Users can view a list chirps
-  + Logged in users can edit existing chirps
+  + Logged in users can see sample pictures
+  + Logged in users can edit existing pictures
+  + Logged in users can click on a picture for it to take to the picture page
+  + Logged in users can comment and like existing pictures
+
 
 ### 4. Post Pictures (04/03/2019, 4 days)
-  + Logged in users can 'like' chirps
-  + The like count is displayed for each chirp
+  + Logged in users can post their own pictures
+  + The like count is displayed for each picture
+
 
 ### 5. Profile Page (04/07/2019, 3 day)
-  + Users have a private dashboard of other user's chirps
-  + Users have a public profile of their own chirps
+  + Shows a list of pictures one has submitted
+  + Can update one's own pictures or delete them
+  + Can set profile picture and background picture
 
 ### 6. Follows (04/09/2019, 2 day)
-  + Users can search for other users through text to see that user's profile
+  + Users can follow each other 
 
 ### 7. Production README (04/10/2019, 0.5 days)
