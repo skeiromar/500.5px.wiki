@@ -35,6 +35,9 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
++ `author_id` references `users`
++ `picture_id` references `pictures`
+
 ## `likes`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
@@ -43,6 +46,9 @@
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
+
++ `author_id` references `users`
++ `picture_id` references `pictures`
 
 ## `follows`
 | column name          | data type | details                        |
@@ -53,7 +59,6 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `author_id` references `users`  
-+ `picture_id` references `pictures`
 
 + index on `[:picture_id, :author_id], unique: true`
 + index on `:author_id, unique: true`
