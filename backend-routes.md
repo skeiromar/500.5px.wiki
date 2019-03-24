@@ -1,0 +1,32 @@
+# Backend Routes
+
+## HTML
+
++ `GET /` `StaticPagesController#root`
+
+## API Endpoints
+
+### `users`
++ `POST /api/users` - sign up
+
+### `session`
++ `POST /api/session` - log in
++ `DELETE /api/session` - log out
+
+### `pictures`
++ `GET /api/pictures` - returns popular pictures (filtered by `data`/`params`)
++ `GET /api/pictures/:id` - returns picture
++ `POST /api/pictures` - creates a picture
++ `PATCH /api/pictures/:id` - edit a picture
++ `DELETE /api/pictures/:id` - remove a picture
+
+### `likes`
++ `POST /api/pictures/:picture_id/likes` - like a picture
++ `DELETE /api/pictures/:picture_id/likes` - unlike a picture
+
+### `comments`
++ `POST /api/pictures/:picture_id/comments` - comment on a picture
++ `DELETE /api/pictures/:picture_id/comments` - remove comment from a picture
+
+
+Note: likes and comments does not include a `GET` route because we will have these routes render the `api/pictures/show.json.jbuilder` view. See [Sample State](sample-state).
