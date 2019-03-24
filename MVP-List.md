@@ -15,16 +15,17 @@
   + Logged in users can comment and like existing pictures
 
 
-### 4. Home Feed (04/03/2019, 4 days)
+### 4. Discover(home) Feed (04/03/2019, 4 days)
   + Logged in users can see pictures other users have posted
   + Logged in users can edit existing pictures
   + Logged in users can click on a picture for it to take to the picture page
 
 ### 5. Follows (04/05/2019, 2 days)
   + Users can follow each other 
+  + Follows count is displayed for each user
 
 ### 6. Profile Page (04/09/2019, 4 days)
-  + Shows a list of pictures one has submitted
+  + Shows a list of pictures one has uploaded
   + Can update one's own pictures or delete them
   + Can set profile picture and background picture
   + Users can see all their followers and all the other users they are following
