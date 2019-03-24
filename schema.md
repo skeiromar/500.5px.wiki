@@ -19,6 +19,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `image`              | string    | not null                       |
+| `title`              | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -31,7 +32,8 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `author_id`       | integer   | not null, indexed, foreign key |
-| `picture_id`      | integer   | not null, indexed, foreign key |             
+| `picture_id`      | integer   | not null, indexed, foreign key |
+| `body`            | string    | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -54,11 +56,13 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `author_id`          | integer   | not null, indexed, foreign key |
+| `follower_id`        | integer   | not null, indexed, foreign key |
+| `followed_id`        | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `author_id` references `users`  
++ `follower_id` references `users`  
++ `followed_id` references `users`  
 
 + index on `[:picture_id, :author_id], unique: true`
 + index on `:author_id, unique: true`
