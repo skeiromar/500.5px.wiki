@@ -20,6 +20,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `image`              | string    | not null                       |
 | `title`              | string    | not null                       |
+| `description`        | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
