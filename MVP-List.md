@@ -1,6 +1,6 @@
 # MVP List
 
-500.5px, a 500px clone, is an online platform for photographers to gain global exposure.
+500.5px, a 500px clone, is an online photography portfolio. Users can publicly share their pictures for others to like and comment on. 
 
 ### 1. Hosting on Heroku (03/26/2019)
 
@@ -11,18 +11,17 @@
 
 ### 3. Post Pictures (03/30/2019, 2 days)
   + Logged in users can post their own pictures
+  + Logged in users can edit existing pictures
   + The like count is displayed for each picture
   + Logged in users can comment and like existing pictures
 
-
-### 4. Discover(home) Feed (04/03/2019, 4 days)
-  + Logged in users can see pictures other users have posted
-  + Logged in users can edit existing pictures
-  + Logged in users can click on a picture for it to take to the picture page
-
-### 5. Follows (04/05/2019, 2 days)
+### 4. Follows (04/01/2019, 2 days)
   + Users can follow each other 
-  + Follows count is displayed for each user
+  + Follows/followed count is displayed for each user
+
+### 5. Discover(home) Feed (04/05/2019, 4 days)
+  + Logged in users can see pictures other users have posted
+  + Logged in users can click on a picture to go to the picture page
 
 ### 6. Profile Page (04/09/2019, 4 days)
   + Shows a list of pictures one has uploaded
