@@ -19,7 +19,7 @@
   + Users can follow each other 
   + Follows/followed count is displayed for each user
 
-### 5. Discover(home) Feed (04/05/2019, 4 days)
+### 5. Discover (home) Feed (04/05/2019, 4 days)
   + Logged in users can see pictures other users have posted
   + Logged in users can click on a picture to go to the picture page
 
