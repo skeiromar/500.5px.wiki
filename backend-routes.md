@@ -9,6 +9,8 @@
 ### `users`
 + `POST /api/users` - sign up
 + `GET /api/users/:id` - get one user's information
++ `POST /api/users/:user_id/follows` - follow a user
++ `DELETE /api/users/:user_id/follows` - unfollow a user
 
 ### `session`
 + `POST /api/session` - log in
