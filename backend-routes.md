@@ -24,10 +24,14 @@
 ### `likes`
 + `POST /api/pictures/:picture_id/likes` - like a picture
 + `DELETE /api/pictures/:picture_id/likes` - unlike a picture
++ `POST /api/pictures/:comment_id/likes` - like a comment
++ `DELETE /api/pictures/:comment_id/likes` - unlike a comment
 
 ### `comments`
 + `POST /api/pictures/:picture_id/comments` - comment on a picture
 + `DELETE /api/pictures/:picture_id/comments` - remove comment from a picture
++ `GET /api/pictures/:picture_id/comments` - get all comments for a picture
+
 
 
 Note: likes and comments does not include a `GET` route because we will have these routes render the `api/pictures/show.json.jbuilder` view. See [Sample State](sample-state).
