@@ -39,7 +39,7 @@
     likes: {
       1: {
         userId: 1,
-        pictureId: 1,
+        likeId: 1,
       }
     }
     users: {
