@@ -8,6 +8,7 @@
 
 ### `users`
 + `POST /api/users` - sign up
++ `GET /api/users/:id` - get one user's information
 
 ### `session`
 + `POST /api/session` - log in
