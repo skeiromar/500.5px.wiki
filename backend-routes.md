@@ -19,6 +19,7 @@
 ### `pictures`
 + `GET /api/pictures` - returns popular pictures (filtered by `data`/`params`)
 + `GET /api/pictures/:id` - returns picture
++ `GET /api/:userId/pictures` - returns all pictures for a user
 + `POST /api/pictures` - creates a picture
 + `PATCH /api/pictures/:id` - edit a picture
 + `DELETE /api/pictures/:id` - remove a picture
@@ -31,7 +32,7 @@
 
 ### `comments`
 + `POST /api/pictures/:picture_id/comments` - comment on a picture
-+ `DELETE /api/pictures/:picture_id/comments` - remove comment from a picture
++ `DELETE /api/comments/:commentId` - remove comment from a picture
 + `GET /api/pictures/:picture_id/comments` - get all comments for a picture
 
 
