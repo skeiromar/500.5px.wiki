@@ -26,8 +26,8 @@
 ### `likes`
 + `POST /api/pictures/:picture_id/likes` - like a picture
 + `DELETE /api/pictures/:picture_id/likes` - unlike a picture
-+ `POST /api/pictures/:comment_id/likes` - like a comment
-+ `DELETE /api/pictures/:comment_id/likes` - unlike a comment
++ `POST /api/comments/:comment_id/likes` - like a comment
++ `DELETE /api/comments/:comment_id/likes` - unlike a comment
 
 ### `comments`
 + `POST /api/pictures/:picture_id/comments` - comment on a picture
