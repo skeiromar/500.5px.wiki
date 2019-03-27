@@ -46,7 +46,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `like_id`            | integer   | not null, indexed, foreign key |
-| `author_id`          | integer   | not null, indexed, foreign key |
+| `author_id`          | integer   | not null, indexed, unique      |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
