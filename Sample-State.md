@@ -9,7 +9,8 @@
         picture: "some_picture_url",
         title: 'a pic I took',
         authorId: 19,
-        likeIds: [1, 35],
+        likerIds: [1, 35],
+        numLikes: 5,
         commentIds: [1,2,3]
       },
       2: {
@@ -17,16 +18,9 @@
         picture: "some_picture_url_2",
         title: 'some picture',
         authorId: 29,
-        likeIds: [14, 15],
+        likerIds: [14, 15],
+        numLikes: 3,
         commentIds: [12,22,13]
-      },
-      3: {
-        id: 3,
-        picture: "some_picture_url_3",
-        title: 'new pictures',
-        authorId: 3,
-        likeIds: [2, 3],
-        commentIds: [11,62,93]
       }
     },
     comments: {
@@ -36,12 +30,6 @@
         pictureId: 3
       }
     },
-    likes: {
-      1: {
-        userId: 1,
-        likeId: 1,
-      }
-    }
     users: {
       1: {
         id: 1,
@@ -49,7 +37,7 @@
         followerIds: [1,2,3],
         followedIds: [1,2,5],
         pictureIds: [1, 2, 5, 7],
-        likeIds: [1, 5, 9],
+        likerIds: [1, 5, 9],
         commentIds: [11,62,93]
       },
       2: {
@@ -58,7 +46,7 @@
         followerIds: [1,2,3],
         followedIds: [1,2,5],
         pictureIds: [10, 12],
-        likeIds: [11, 15],
+        likerIds: [11, 15],
         commentIds: [112,621,939]
       }
     }
