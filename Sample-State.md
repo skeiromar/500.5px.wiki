@@ -37,7 +37,7 @@
         followerIds: [1,2,3],
         followedIds: [1,2,5],
         pictureIds: [1, 2, 5, 7],
-        likerIds: [1, 5, 9],
+        likedPictureIds: [1, 5, 9],
         commentIds: [11,62,93]
       },
       2: {
@@ -46,7 +46,7 @@
         followerIds: [1,2,3],
         followedIds: [1,2,5],
         pictureIds: [10, 12],
-        likerIds: [11, 15],
+        likedPictureIds: [11, 15],
         commentIds: [112,621,939]
       }
     }
